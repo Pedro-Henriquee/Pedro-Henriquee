@@ -1,6 +1,6 @@
 ### Olá! Sou o Pedro Henrique 👋
 
-- 📚 Cursando Engenharia de Software
+- 📚 Cursando Tecnologia da Informação - UNIVESP
 - 💬 Contate-me: pedrohenrique20311@gmail.com. Fico feliz em te ajudar!
 
 <div align="center">
