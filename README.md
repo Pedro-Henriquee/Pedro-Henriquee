@@ -1,29 +1,33 @@
-### Olá! Sou o Pedro Henrique 👋
+### Hi, I'm Pedro Henrique 👋
 
-- 📚 Cursando Tecnologia da Informação - UNIVESP
-- 💬 Contate-me: pedrohenrique20311@gmail.com. Fico feliz em te ajudar!
+Developer moving into **Java backend**, focused on microservices and cloud.
 
-<div align="center">
-  <a href="https://github.com/Pedro-Henriquee/">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Pedro-Henriquee&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro-Henriquee&layout=compact&langs_count=7&theme=dark"/>
-</div>
+- 💼 Power Platform development intern at MSD Animal Health
+- 🛠️ Previously a web developer at Ponto Gov Sistemas (PHP, JavaScript and PostgreSQL)
+- 🎓 B.S. in Information Technology at UNIVESP, expected June 2027
+- 🌱 Currently studying Java 21 and Spring Boot
+- 📍 São Paulo, Brazil
 
-<div> 
-<div style="display: inline_block"><br>
-  <img align="center" alt="pedro-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="pedro-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="pedro-JS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-  <img align="center" alt="pedro-php" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg">
-  <img align="center" alt="pedro-java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg">
-  <img align="center" alt="pedro-postgreeSQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="pedro-angular" heigth="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-          
-</div>
+### Tech stack
 
-##
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/pedro-henrique-sw/)
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=gmail&logoColor=007BFF)](mailto:pedrohenrique20311@gmai.com)
+<p>
+  <img alt="Java" title="Java" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+  <img alt="PostgreSQL" title="PostgreSQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img alt="Git" title="Git" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img alt="PHP" title="PHP" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
+  <img alt="JavaScript" title="JavaScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+  <img alt="Angular" title="Angular" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg">
+  <img alt="HTML5" title="HTML5" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img alt="CSS3" title="CSS3" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+</p>
 
+### Projects
 
-  
+- [java-desafio-estagio](https://github.com/Pedro-Henriquee/java-desafio-estagio): solution to an internship coding challenge in Java
+- [angular-psn-store](https://github.com/Pedro-Henriquee/angular-psn-store): Angular project modeled on the PlayStation Store
+- [angular-blog](https://github.com/Pedro-Henriquee/angular-blog): blog built with Angular from a Dribbble design
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/pedro-henrique-sw/)
+[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrohenrique20311@gmail.com)
