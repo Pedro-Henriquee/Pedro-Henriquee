@@ -6,7 +6,7 @@ Developer moving into **Java backend**, focused on microservices and cloud.
 - 🛠️ Previously a web developer at Ponto Gov Sistemas (PHP, JavaScript and PostgreSQL)
 - 🎓 B.S. in Information Technology at UNIVESP, expected June 2027
 - ☁️ AWS Certified Cloud Practitioner
-- 🌱 Currently studying Java 21 and Spring Boot
+- 🌱 Currently studying Java 25 and Spring Boot
 - 📍 São Paulo, Brazil
 
 ### Tech stack
