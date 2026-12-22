@@ -5,6 +5,7 @@ Developer moving into **Java backend**, focused on microservices and cloud.
 - 💼 Power Platform development intern at MSD Animal Health
 - 🛠️ Previously a web developer at Ponto Gov Sistemas (PHP, JavaScript and PostgreSQL)
 - 🎓 B.S. in Information Technology at UNIVESP, expected June 2027
+- ☁️ AWS Certified Cloud Practitioner
 - 🌱 Currently studying Java 21 and Spring Boot
 - 📍 São Paulo, Brazil
 
